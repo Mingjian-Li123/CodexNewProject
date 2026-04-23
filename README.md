@@ -1,0 +1,2 @@
+# CodexNewProject
+vibe coding
